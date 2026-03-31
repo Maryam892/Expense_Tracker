@@ -12,7 +12,6 @@ The goal is to help users **efficiently track their spending** with a clean, int
 - Add expenses with **name** and **amount**
 - Automatically updates **total expenses**
 - Toggle currency between **TRY** and **PKR**
-- Pastel-colored, aesthetic UI with subtle animations
 - Table updates dynamically whenever data changes
 
 
